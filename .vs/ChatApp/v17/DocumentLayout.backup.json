@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Enes\\Desktop\\ChatApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61B42B52-F1DB-471E-AB47-568F43F324CC}|ChatApp.API\\ChatApp.API.csproj|c:\\users\\enes\\desktop\\chatapp\\chatapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61B42B52-F1DB-471E-AB47-568F43F324CC}|ChatApp.API\\ChatApp.API.csproj|solutionrelative:chatapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B42B52-F1DB-471E-AB47-568F43F324CC}|ChatApp.API\\ChatApp.API.csproj|c:\\users\\enes\\desktop\\chatapp\\chatapp.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61B42B52-F1DB-471E-AB47-568F43F324CC}|ChatApp.API\\ChatApp.API.csproj|solutionrelative:chatapp.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61B42B52-F1DB-471E-AB47-568F43F324CC}|ChatApp.API\\ChatApp.API.csproj|c:\\users\\enes\\desktop\\chatapp\\chatapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{61B42B52-F1DB-471E-AB47-568F43F324CC}|ChatApp.API\\ChatApp.API.csproj|solutionrelative:chatapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5911D0F-A995-4EC0-82C3-28DB62F8F69D}|ChatApp.Infrastructure\\ChatApp.Infrastructure.csproj|c:\\users\\enes\\desktop\\chatapp\\chatapp.infrastructure\\signalr\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5911D0F-A995-4EC0-82C3-28DB62F8F69D}|ChatApp.Infrastructure\\ChatApp.Infrastructure.csproj|solutionrelative:chatapp.infrastructure\\signalr\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5911D0F-A995-4EC0-82C3-28DB62F8F69D}|ChatApp.Infrastructure\\ChatApp.Infrastructure.csproj|c:\\users\\enes\\desktop\\chatapp\\chatapp.infrastructure\\auth\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5911D0F-A995-4EC0-82C3-28DB62F8F69D}|ChatApp.Infrastructure\\ChatApp.Infrastructure.csproj|solutionrelative:chatapp.infrastructure\\auth\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C55E25E-D360-4EEA-B1FC-99053272BBD2}|ChatApp.Application\\ChatApp.Application.csproj|c:\\users\\enes\\desktop\\chatapp\\chatapp.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C55E25E-D360-4EEA-B1FC-99053272BBD2}|ChatApp.Application\\ChatApp.Application.csproj|solutionrelative:chatapp.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\ChatApp\\ChatApp.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "ChatApp.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\ChatApp\\ChatApp.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "ChatApp.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:25:41.171Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\ChatApp\\ChatApp.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ChatApp.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\ChatApp\\ChatApp.API\\appsettings.json",
+              "RelativeToolTip": "ChatApp.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-09T18:49:30.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\ChatApp\\ChatApp.API\\Program.cs",
+              "RelativeDocumentMoniker": "ChatApp.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\ChatApp\\ChatApp.API\\Program.cs",
+              "RelativeToolTip": "ChatApp.API\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAQwCwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:38:05.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\ChatApp\\ChatApp.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ChatApp.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\ChatApp\\ChatApp.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ChatApp.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:34:52.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\ChatApp\\ChatApp.Infrastructure\\SignalR\\ChatHub.cs",
+              "RelativeDocumentMoniker": "ChatApp.Infrastructure\\SignalR\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\ChatApp\\ChatApp.Infrastructure\\SignalR\\ChatHub.cs",
+              "RelativeToolTip": "ChatApp.Infrastructure\\SignalR\\ChatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:32:31.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Enes\\Desktop\\ChatApp\\ChatApp.Infrastructure\\Auth\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "ChatApp.Infrastructure\\Auth\\JwtTokenService.cs",
+              "ToolTip": "C:\\Users\\Enes\\Desktop\\ChatApp\\ChatApp.Infrastructure\\Auth\\JwtTokenService.cs",
+              "RelativeToolTip": "ChatApp.Infrastructure\\Auth\\JwtTokenService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAB0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T18:29:57.137Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
